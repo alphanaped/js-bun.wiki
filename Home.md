@@ -47,3 +47,9 @@ Create Web Server using Bun.serve API like following
 `bunt startWatch add first run --watch run index.ts in package.json under scripts sub object at key startWatch`
 
 `bun startHot add first run --hot run index.ts in package.json under scripts sub object at key startHot`
+
+# .env
+create .env file and set port = 9999 and then refer it in index.ts in Bun.serve() api like following
+
+`port: process.env.PORT || 8000 this is old way to refer`
+`port: Bun.env.PORT || 8000`
