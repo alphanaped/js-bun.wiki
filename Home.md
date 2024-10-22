@@ -33,3 +33,15 @@ express.js, coawa and Elesia.js
 1. `mkdir quickstart`
 2. `cd quickstart`
 3. `bun init -y`
+4. `bun run index.ts`
+
+if you want to run using `bun start` then add script in package.js step 4 using start as a key.
+
+# BUN API's
+Create Web Server using Bun.serve API like following
+1. in index.ts add following
+2. `const server = Bun.serve({port: 9999, return, fetch(req){return new Response("Hello from bun server")}});`
+
+`bun start add first bun run index.ts in Package.json under script sub object`
+`bunt startWatch add first run --watch run index.ts in package.json under scripts sub object at key startWatch`
+`bun startHot add first run --hot run index.ts in package.json under scripts sub object at key startHot`
