@@ -19,11 +19,11 @@ bun implement globals like process, buffer etc
 
 `bun.sh`
 
-`bun --version` // 1.0.25 dated Oct 22, 24, at 10:21AM
+`bun --version or bun -v` // 1.0.25 dated Oct 22, 24, at 10:21AM
 
 `bun upgrade`
 
-`bun --version` // 1.1.32
+`bun --version or bun -v` // 1.1.32
 
 # framework used with Bun 
 express.js, coawa and Elesia.js
