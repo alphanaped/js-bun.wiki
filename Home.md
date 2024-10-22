@@ -17,6 +17,7 @@ Common Task in Web Development
 
 bun implement globals like process, buffer etc
 
+
 `bun.sh`
 
 `bun --version or bun -v` // 1.0.25 dated Oct 22, 24, at 10:21AM
@@ -53,3 +54,13 @@ create .env file and set port = 9999 and then refer it in index.ts in Bun.serve(
 
 `port: process.env.PORT || 8000 this is old way to refer`
 `port: Bun.env.PORT || 8000`
+
+# Routing or Creating Link of Home and Blog page
+
+`const url = new URL(req.url);`
+
+`if(url.pathname === '/') return new Response('home');`
+
+`if(url.pathname === '/blog' return new Response('blog');`
+
+`return new Response('404'); `
