@@ -27,3 +27,9 @@ bun implement globals like process, buffer etc
 
 # framework used with Bun 
 express.js, coawa and Elesia.js
+
+# Create a New Project in Bun
+
+1. `mkdir quickstart`
+2. `cd quickstart`
+3. `bun init -y`
