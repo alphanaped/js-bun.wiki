@@ -1,0 +1,20 @@
+Welcome to the js-bun wiki!
+
+* https://www.youtube.com/watch?v=U4JVw8K19uY
+
+# Bun
+1. JS and TS Runtime
+2. Package Manager
+3. Bundler
+4. Task Runner
+5. Tester ( to test application need test framework )
+
+bun is written in Low Level Fast, Safe and Simple Zig Programming Language which drop-in for c and c++ 
+
+Common Task in Web Development
+1. Creating Web Service
+2. Manipulating files
+
+bun implement globals like process, buffer etc
+
+`bun --version`
