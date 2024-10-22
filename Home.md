@@ -70,3 +70,13 @@ create .env file and set port = 9999 and then refer it in index.ts in Bun.serve(
 `bunx cowsay gmbajwa`
 `bunx create react app`
 
+# Bun Package Manager
+add, remove, update Packages
+## Front End Packages
+1. bootstrap
+2. sass
+3. tailwindcss
+4. fontawesome
+
+## BackEnd Packages
+1. axios 
