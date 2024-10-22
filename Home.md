@@ -43,5 +43,7 @@ Create Web Server using Bun.serve API like following
 2. `const server = Bun.serve({port: 9999, return, fetch(req){return new Response("Hello from bun server")}});`
 
 `bun start add first bun run index.ts in Package.json under script sub object`
+
 `bunt startWatch add first run --watch run index.ts in package.json under scripts sub object at key startWatch`
+
 `bun startHot add first run --hot run index.ts in package.json under scripts sub object at key startHot`
