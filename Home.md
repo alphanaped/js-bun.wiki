@@ -64,3 +64,8 @@ create .env file and set port = 9999 and then refer it in index.ts in Bun.serve(
 `if(url.pathname === '/blog' return new Response('blog');`
 
 `return new Response('404'); `
+
+# Run a Package without installing it bun x or bunx
+
+`bunx cowsay gmbajwa`
+`bunx create react app`
