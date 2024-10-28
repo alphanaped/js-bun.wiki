@@ -77,8 +77,8 @@ add, remove, update Packages
 2. sass
 3. tailwindcss
 4. fontawesome
-5. loadash
-6. normalize.css
+
+
 
 ## BackEnd Packages
 1. axios
